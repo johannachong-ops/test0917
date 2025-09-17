@@ -1,1 +1,1 @@
-Hello morning
+print ("Hello morning")
